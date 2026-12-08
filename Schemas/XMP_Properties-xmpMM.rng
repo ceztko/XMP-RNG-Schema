@@ -91,7 +91,7 @@ ISO16684-1.Properties-xx patterns for the necessary namespaces.
     <rng:define name="xmpMM.DocumentID" combine="choice">
         <rng:element name="xmpMM:DocumentID">
             <rng:ref name="ISO16684-1.Types.Base.URI" condition="$IsPDFA1 or $IsPDFA2 or $IsPDFA3"/>
-            <!-- CHECK-ME In ISO16684-1:2019 it is GUID, but remains URI in XMPSpecificationPart2.pdf 2016 -->
+            <!-- NOTE: In ISO16684-1:2019 it is GUID, but remains URI until XMPSpecificationPart2.pdf 2016. Fixed in 2022 revision -->
             <rng:ref name="ISO16684-1.Types.QValue.GUID" condition="$IsPDFA4OrGreater"/>
         </rng:element>
     </rng:define>
@@ -103,7 +103,7 @@ ISO16684-1.Properties-xx patterns for the necessary namespaces.
     <rng:define name="xmpMM.InstanceID" combine="choice">
         <rng:element name="xmpMM:InstanceID">
             <rng:ref name="ISO16684-1.Types.QValue.URI" condition="$IsPDFA2 or $IsPDFA3"/>
-            <!-- CHECK-ME In ISO16684-1:2019 it is GUID, but remains URI in XMPSpecificationPart2.pdf 2016 -->
+            <!-- NOTE: In ISO16684-1:2019 it is GUID, but remains URI until XMPSpecificationPart2.pdf 2016. Fixed in 2022 revision -->
             <rng:ref name="ISO16684-1.Types.QValue.GUID" condition="$IsPDFA4OrGreater"/>
         </rng:element>
     </rng:define>
@@ -139,7 +139,7 @@ ISO16684-1.Properties-xx patterns for the necessary namespaces.
     </rng:define>
     <rng:define name="xmpMM.OriginalDocumentID" combine="choice">
         <rng:element name="xmpMM:OriginalDocumentID">
-            <!-- CHECK-ME In ISO16684-1:2019 it is GUID, but remains URI in XMPSpecificationPart2.pdf 2016 -->
+            <!-- NOTE: In ISO16684-1:2019 it is GUID, but remains URI until XMPSpecificationPart2.pdf 2016. Fixed in 2022 revision -->
             <rng:ref name="ISO16684-1.Types.QValue.GUID"/>
         </rng:element>
     </rng:define>

@@ -1430,7 +1430,7 @@
         <rng:choice>
             <rng:value type="string">24Timecode</rng:value>
             <rng:value type="string">25Timecode</rng:value>
-            <!-- CHECK-ME "(semicolon delimiter)" should not be part of the enumeration -->
+            <!-- NOTE: "(semicolon delimiter)", much more clear in the recent specifications thanks to the choice of fonts -->
             <rng:value type="string">2997DropTimecode </rng:value>
             <rng:value type="string">2997NonDropTimecode</rng:value>
             <rng:value type="string">30Timecode</rng:value>
